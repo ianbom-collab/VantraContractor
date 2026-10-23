@@ -1,0 +1,229 @@
+[
+  {
+    "name": "mobile menu opens and focuses Work",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "menu focus remains trapped",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "Escape closes menu and restores focus",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "Services anchor navigates and closes menu",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "Services anchor clears the fixed header exactly once",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "Contact anchor navigates and closes menu",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "Contact anchor clears the fixed header exactly once",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "About anchor navigates and closes menu",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "About anchor clears the fixed header exactly once",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "mobile team scroller advances",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "mobile team scroller returns",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "empty inquiry shows three errors and focuses name",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "invalid email is rejected",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "valid inquiry opens encoded WhatsApp destination",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "blocked WhatsApp window produces an honest error",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "project gallery advances",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "project gallery wraps backwards",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "project gallery indicators navigate",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "project gallery keyboard navigation works",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "project gallery supports touch dragging",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "full-size image opens a local asset",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "detail inquiry includes project context",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "desktop team arrows disable when both portraits fit",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "header becomes opaque after scrolling",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "all inquiry fields have accessible labels",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "solid-surface text meets 4.5:1 contrast",
+    "passed": true,
+    "detail": [
+      {
+        "selector": ".services-section .eyebrow",
+        "ratio": 9.078329008996242
+      },
+      {
+        "selector": ".services-grid p",
+        "ratio": 9.078329008996242
+      },
+      {
+        "selector": ".process-grid p",
+        "ratio": 9.518270415224858
+      },
+      {
+        "selector": ".contact-description",
+        "ratio": 9.078329008996242
+      },
+      {
+        "selector": ".floating-field span",
+        "ratio": 9.078329008996242
+      },
+      {
+        "selector": ".form-actions > p",
+        "ratio": 9.078329008996242
+      },
+      {
+        "selector": ".about-paragraphs",
+        "ratio": 9.518270415224858
+      },
+      {
+        "selector": ".footer-information address",
+        "ratio": 9.518270415224858
+      },
+      {
+        "selector": ".footer-copyright",
+        "ratio": 5.082018071470556
+      }
+    ]
+  },
+  {
+    "name": "reduced-motion hero remains static",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "hero advances without reduced motion",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "desktop fullscreen navigation opens",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "listing contains all nine linked projects with h2 headings",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "project tile navigation works",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "project back navigation works",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "listing back navigation works",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "unknown projects render the 404 page",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "all 55 route/viewport checks have no overflow",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "all 55 route/viewport checks have no broken images",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "all 55 route/viewport checks have no console or hydration errors",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "all 55 route/viewport checks have no prohibited copy",
+    "passed": true,
+    "detail": null
+  }
+]

@@ -1,0 +1,2307 @@
+[
+  {
+    "route": "/",
+    "viewport": [
+      1440,
+      900
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "services",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "process",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "projects",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      },
+      {
+        "id": "about",
+        "heightDelta": 0,
+        "topDelta": 0.7998046875
+      }
+    ],
+    "headings": [
+      {
+        "text": "One studio for design and build.",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Design through every stage",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Latest Work",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "We are Arctex Indonesia",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works",
+    "viewport": [
+      1440,
+      900
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0.774993896484375,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0.774993896484375
+      }
+    ],
+    "headings": [
+      {
+        "text": "Our Work",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Rumah Teduh",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Kayu Loft",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Villa Saka",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Atrium Niaga",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Selasar Ampat",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Tangga Bening",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Ruang Cahaya",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Dapur Terbuka",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Balai Senja",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/rumah-teduh",
+    "viewport": [
+      1440,
+      900
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Rumah Teduh",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/kayu-loft",
+    "viewport": [
+      1440,
+      900
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Kayu Loft",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/villa-saka",
+    "viewport": [
+      1440,
+      900
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Villa Saka",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/atrium-niaga",
+    "viewport": [
+      1440,
+      900
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Atrium Niaga",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/selasar-ampat",
+    "viewport": [
+      1440,
+      900
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Selasar Ampat",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/tangga-bening",
+    "viewport": [
+      1440,
+      900
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Tangga Bening",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/ruang-cahaya",
+    "viewport": [
+      1440,
+      900
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Ruang Cahaya",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/dapur-terbuka",
+    "viewport": [
+      1440,
+      900
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Dapur Terbuka",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/balai-senja",
+    "viewport": [
+      1440,
+      900
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Balai Senja",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "services",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "process",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "projects",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.800048828125,
+        "topDelta": 0
+      },
+      {
+        "id": "about",
+        "heightDelta": 0,
+        "topDelta": 0.7998046875
+      }
+    ],
+    "headings": [
+      {
+        "text": "One studio for design and build.",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Design through every stage",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Latest Work",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "We are Arctex Indonesia",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 1.70001220703125,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 1.70001220703125
+      }
+    ],
+    "headings": [
+      {
+        "text": "Our Work",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Rumah Teduh",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Kayu Loft",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Villa Saka",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Atrium Niaga",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Selasar Ampat",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Tangga Bening",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Ruang Cahaya",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Dapur Terbuka",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Balai Senja",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/rumah-teduh",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.800048828125,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Rumah Teduh",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/kayu-loft",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.800048828125,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Kayu Loft",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/villa-saka",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.800048828125,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Villa Saka",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/atrium-niaga",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.800048828125,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Atrium Niaga",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/selasar-ampat",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.800048828125,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Selasar Ampat",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/tangga-bening",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.800048828125,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Tangga Bening",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/ruang-cahaya",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.800048828125,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Ruang Cahaya",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/dapur-terbuka",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.800048828125,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Dapur Terbuka",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/balai-senja",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.800048828125,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Balai Senja",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": [
+      768,
+      1024
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "services",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "process",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "projects",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      },
+      {
+        "id": "about",
+        "heightDelta": 0,
+        "topDelta": 0.7998046875
+      }
+    ],
+    "headings": [
+      {
+        "text": "One studio for design and build.",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Design through every stage",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Latest Work",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "We are Arctex Indonesia",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works",
+    "viewport": [
+      768,
+      1024
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": -1.5,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": -1.5
+      }
+    ],
+    "headings": [
+      {
+        "text": "Our Work",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Rumah Teduh",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Kayu Loft",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Villa Saka",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Atrium Niaga",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Selasar Ampat",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Tangga Bening",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Ruang Cahaya",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Dapur Terbuka",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Balai Senja",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/rumah-teduh",
+    "viewport": [
+      768,
+      1024
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Rumah Teduh",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/kayu-loft",
+    "viewport": [
+      768,
+      1024
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Kayu Loft",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/villa-saka",
+    "viewport": [
+      768,
+      1024
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Villa Saka",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/atrium-niaga",
+    "viewport": [
+      768,
+      1024
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Atrium Niaga",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/selasar-ampat",
+    "viewport": [
+      768,
+      1024
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Selasar Ampat",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/tangga-bening",
+    "viewport": [
+      768,
+      1024
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Tangga Bening",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/ruang-cahaya",
+    "viewport": [
+      768,
+      1024
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Ruang Cahaya",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/dapur-terbuka",
+    "viewport": [
+      768,
+      1024
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Dapur Terbuka",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/balai-senja",
+    "viewport": [
+      768,
+      1024
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Balai Senja",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": [
+      390,
+      844
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "services",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "process",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "projects",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      },
+      {
+        "id": "about",
+        "heightDelta": 0,
+        "topDelta": 0.7998046875
+      }
+    ],
+    "headings": [
+      {
+        "text": "One studio for design and build.",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Design through every stage",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Latest Work",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "We are Arctex Indonesia",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works",
+    "viewport": [
+      390,
+      844
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": -2.25,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": -2.25
+      }
+    ],
+    "headings": [
+      {
+        "text": "Our Work",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Rumah Teduh",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Kayu Loft",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Villa Saka",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Atrium Niaga",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Selasar Ampat",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Tangga Bening",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Ruang Cahaya",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Dapur Terbuka",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Balai Senja",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/rumah-teduh",
+    "viewport": [
+      390,
+      844
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Rumah Teduh",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/kayu-loft",
+    "viewport": [
+      390,
+      844
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Kayu Loft",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/villa-saka",
+    "viewport": [
+      390,
+      844
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Villa Saka",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/atrium-niaga",
+    "viewport": [
+      390,
+      844
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Atrium Niaga",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/selasar-ampat",
+    "viewport": [
+      390,
+      844
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Selasar Ampat",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/tangga-bening",
+    "viewport": [
+      390,
+      844
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Tangga Bening",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/ruang-cahaya",
+    "viewport": [
+      390,
+      844
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Ruang Cahaya",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/dapur-terbuka",
+    "viewport": [
+      390,
+      844
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Dapur Terbuka",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/balai-senja",
+    "viewport": [
+      390,
+      844
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Balai Senja",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": [
+      375,
+      812
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "services",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "process",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "projects",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      },
+      {
+        "id": "about",
+        "heightDelta": 0,
+        "topDelta": 0.80029296875
+      }
+    ],
+    "headings": [
+      {
+        "text": "One studio for design and build.",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Design through every stage",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Latest Work",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "We are Arctex Indonesia",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works",
+    "viewport": [
+      375,
+      812
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": -2.25,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": -2.25
+      }
+    ],
+    "headings": [
+      {
+        "text": "Our Work",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Rumah Teduh",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Kayu Loft",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Villa Saka",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Atrium Niaga",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Selasar Ampat",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Tangga Bening",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Ruang Cahaya",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Dapur Terbuka",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Balai Senja",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/rumah-teduh",
+    "viewport": [
+      375,
+      812
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Rumah Teduh",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/kayu-loft",
+    "viewport": [
+      375,
+      812
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Kayu Loft",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/villa-saka",
+    "viewport": [
+      375,
+      812
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Villa Saka",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/atrium-niaga",
+    "viewport": [
+      375,
+      812
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Atrium Niaga",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/selasar-ampat",
+    "viewport": [
+      375,
+      812
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Selasar Ampat",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/tangga-bening",
+    "viewport": [
+      375,
+      812
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Tangga Bening",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/ruang-cahaya",
+    "viewport": [
+      375,
+      812
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Ruang Cahaya",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/dapur-terbuka",
+    "viewport": [
+      375,
+      812
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Dapur Terbuka",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  },
+  {
+    "route": "/works/balai-senja",
+    "viewport": [
+      375,
+      812
+    ],
+    "sections": [
+      {
+        "id": "section-0",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "section-1",
+        "heightDelta": 0,
+        "topDelta": 0
+      },
+      {
+        "id": "contact",
+        "heightDelta": 0.79998779296875,
+        "topDelta": 0
+      }
+    ],
+    "headings": [
+      {
+        "text": "Balai Senja",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      },
+      {
+        "text": "Let's create something together",
+        "fontSizeMatches": true,
+        "heightDelta": 0
+      }
+    ]
+  }
+]

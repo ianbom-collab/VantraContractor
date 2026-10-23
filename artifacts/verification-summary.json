@@ -1,0 +1,18 @@
+{
+  "pages": 11,
+  "viewports": 5,
+  "referenceLocalCaptures": 110,
+  "functionalChecks": 38,
+  "allFunctionalChecksPassed": true,
+  "unitTests": 4,
+  "build": "passed",
+  "lint": "passed",
+  "typecheck": "passed",
+  "maxSectionHeightDelta": 2.25,
+  "maxSectionTopDelta": 2.25,
+  "headingSizeMismatches": 0,
+  "headingWrapMismatches": 0,
+  "minSolidSurfaceTextContrast": 5.082018071470556,
+  "localPhotographs": 41,
+  "httpStatusesPassed": true
+}

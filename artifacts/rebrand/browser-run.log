@@ -1,0 +1,142 @@
+PASS 1440 /
+PASS 1440 / section geometry preserved
+PASS 1440 / structure and type scale preserved
+PASS 1440 /works
+PASS 1440 /works section geometry preserved
+PASS 1440 /works structure and type scale preserved
+PASS 1440 /works/sela-residence
+PASS 1440 /works/sela-residence section geometry preserved
+PASS 1440 /works/sela-residence structure and type scale preserved
+PASS 1440 /works/nocturne-house
+PASS 1440 /works/the-avara-villa
+PASS 1440 /works/forme-workspace
+PASS 1440 /works/terra-courtyard
+PASS 1440 /works/maison-kova
+PASS 1440 /works/the-luma-house
+PASS 1440 /works/atelier-sora
+PASS 1440 /works/pavilion-nusa
+PASS 1440 fullscreen menu bounds 0
+PASS 1440 focus trap
+PASS 1440 close restores focus and input 0
+PASS 1440 fullscreen menu bounds 1
+PASS 1440 close restores focus and input 1
+PASS 1920 /
+PASS 1920 / section geometry preserved
+PASS 1920 / structure and type scale preserved
+PASS 1920 /works
+PASS 1920 /works section geometry preserved
+PASS 1920 /works structure and type scale preserved
+PASS 1920 /works/sela-residence
+PASS 1920 /works/sela-residence section geometry preserved
+PASS 1920 /works/sela-residence structure and type scale preserved
+PASS 1920 /works/nocturne-house
+PASS 1920 /works/the-avara-villa
+PASS 1920 /works/forme-workspace
+PASS 1920 /works/terra-courtyard
+PASS 1920 /works/maison-kova
+PASS 1920 /works/the-luma-house
+PASS 1920 /works/atelier-sora
+PASS 1920 /works/pavilion-nusa
+PASS 1920 fullscreen menu bounds 0
+PASS 1920 focus trap
+PASS 1920 close restores focus and input 0
+PASS 1920 fullscreen menu bounds 1
+PASS 1920 close restores focus and input 1
+PASS 768 /
+PASS 768 / section geometry preserved
+PASS 768 / structure and type scale preserved
+PASS 768 /works
+PASS 768 /works section geometry preserved
+PASS 768 /works structure and type scale preserved
+PASS 768 /works/sela-residence
+PASS 768 /works/sela-residence section geometry preserved
+PASS 768 /works/sela-residence structure and type scale preserved
+PASS 768 /works/nocturne-house
+PASS 768 /works/the-avara-villa
+PASS 768 /works/forme-workspace
+PASS 768 /works/terra-courtyard
+PASS 768 /works/maison-kova
+PASS 768 /works/the-luma-house
+PASS 768 /works/atelier-sora
+PASS 768 /works/pavilion-nusa
+PASS 768 fullscreen menu bounds 0
+PASS 768 focus trap
+PASS 768 close restores focus and input 0
+PASS 768 fullscreen menu bounds 1
+PASS 768 close restores focus and input 1
+PASS 390 /
+PASS 390 / section geometry preserved
+PASS 390 / structure and type scale preserved
+PASS 390 /works
+PASS 390 /works section geometry preserved
+PASS 390 /works structure and type scale preserved
+PASS 390 /works/sela-residence
+PASS 390 /works/sela-residence section geometry preserved
+PASS 390 /works/sela-residence structure and type scale preserved
+PASS 390 /works/nocturne-house
+PASS 390 /works/the-avara-villa
+PASS 390 /works/forme-workspace
+PASS 390 /works/terra-courtyard
+PASS 390 /works/maison-kova
+PASS 390 /works/the-luma-house
+PASS 390 /works/atelier-sora
+PASS 390 /works/pavilion-nusa
+PASS 390 fullscreen menu bounds 0
+PASS 390 focus trap
+PASS 390 close restores focus and input 0
+PASS 390 fullscreen menu bounds 1
+PASS 390 close restores focus and input 1
+PASS 375 /
+PASS 375 / section geometry preserved
+PASS 375 / structure and type scale preserved
+PASS 375 /works
+PASS 375 /works section geometry preserved
+PASS 375 /works structure and type scale preserved
+PASS 375 /works/sela-residence
+PASS 375 /works/sela-residence section geometry preserved
+PASS 375 /works/sela-residence structure and type scale preserved
+PASS 375 /works/nocturne-house
+PASS 375 /works/the-avara-villa
+PASS 375 /works/forme-workspace
+PASS 375 /works/terra-courtyard
+PASS 375 /works/maison-kova
+PASS 375 /works/the-luma-house
+PASS 375 /works/atelier-sora
+PASS 375 /works/pavilion-nusa
+PASS 375 fullscreen menu bounds 0
+PASS 375 focus trap
+PASS 375 close restores focus and input 0
+PASS 375 fullscreen menu bounds 1
+PASS 375 close restores focus and input 1
+PASS Services cross-page anchor
+PASS Services fixed-header offset
+PASS Contact cross-page anchor
+PASS Contact fixed-header offset
+PASS About cross-page anchor
+PASS About fixed-header offset
+PASS Work menu navigation
+PASS team scroller advances
+PASS team scroller returns
+PASS empty inquiry rejected
+PASS invalid email rejected
+PASS inquiry uses supplied WhatsApp with encoded content
+PASS blocked pop-up reported honestly
+PASS supplied email linked
+PASS gallery next
+PASS gallery wraps backwards
+PASS gallery indicators and keyboard
+PASS detail inquiry includes renamed context
+PASS legacy redirect sela-residence
+PASS legacy redirect nocturne-house
+PASS legacy redirect the-avara-villa
+PASS legacy redirect forme-workspace
+PASS legacy redirect terra-courtyard
+PASS legacy redirect maison-kova
+PASS legacy redirect the-luma-house
+PASS legacy redirect atelier-sora
+PASS legacy redirect pavilion-nusa
+PASS unknown project uses 404
+PASS hero advances under normal motion
+PASS hero pause accessible through keyboard
+PASS hero pause holds frame
+{"checks": 141, "failed": 0, "target": "AEFCE8366E058AFC74F065C710D055E3"}

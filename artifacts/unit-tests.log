@@ -1,0 +1,16 @@
+
+> arctex@1.0.0 test
+> tsx --test tests/*.test.ts
+
+✔ all nine reference projects have ten local gallery assets and complete metadata (3.8198ms)
+✔ whitespace-only fields, invalid email and unknown project types are rejected (0.8994ms)
+✔ inquiry handoff encodes input and project context without sending a message (0.2043ms)
+✔ only approved genuine portraits reuse original photographic assets (1.0381ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 154.2618

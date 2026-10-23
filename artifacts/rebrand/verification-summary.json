@@ -1,0 +1,30 @@
+{
+  "brand": "VANTRA STUDIO",
+  "verifiedAt": "2026-10-23T17:35:46.027Z",
+  "preview": "http://127.0.0.1:3120",
+  "productionBuild": "passed",
+  "lint": "passed",
+  "typecheck": "passed",
+  "unitTests": 7,
+  "browserChecks": 141,
+  "touchChecks": 3,
+  "httpChecks": 35,
+  "routeViewportChecks": 55,
+  "baselineComparisons": 15,
+  "maxSectionGeometryDeltaPx": 0,
+  "legacyBrandAudit": "No inherited identity, contacts, staff, or logos in active source or public assets. Legacy project slugs remain only in redirects and regression checks.",
+  "limitations": [
+    "Set NEXT_PUBLIC_SITE_URL before deployment; no canonical business domain was supplied.",
+    "Contact destinations are user-supplied; ownership and external availability are not independently verified.",
+    "Projects are self-directed visual studies; team identities are fictional personas with non-identifying editorial imagery."
+  ],
+  "evidence": [
+    "checks.json",
+    "touch-checks.json",
+    "http-checks.json",
+    "geometry-comparison.json",
+    "before/",
+    "after/",
+    "build.log"
+  ]
+}

@@ -1,0 +1,866 @@
+{
+  "projects": [
+    {
+      "slug": "sela-residence",
+      "name": "Sela Residence",
+      "status": "Design study",
+      "concept": "A courtyard home study shaped around small pauses between rooms. Quiet geometry, tactile stone, and timber screens make the threshold between inside and outside the focus. Deep openings suggest a softer daylight, while shared spaces gather around a sheltered garden.",
+      "category": "Residential Architecture",
+      "images": [
+        {
+          "src": "/images/photography/contemporary-villa-against-cloudy-blue-sky-7031595.webp",
+          "alt": "Contemporary house with wood and stone facade set against a vibrant blue sky. Reference photograph for Sela Residence.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/stylish-modern-villa-17174766.webp",
+          "alt": "Modern villa with wooden accents and lush greenery in urban setting. Reference photograph for Sela Residence.",
+          "width": 1800,
+          "height": 2700,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/interior-design-of-a-house-1571460.webp",
+          "alt": "Contemporary living room with neutral tones, a sleek sofa, and elegant wooden staircase. Reference photograph for Sela Residence.",
+          "width": 2400,
+          "height": 1543,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/courtyard-of-modern-residential-house-in-summer-7031600.webp",
+          "alt": "Contemporary villa with large green lawn and clear blue sky. Reference photograph for Sela Residence.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/exterior-of-fenced-modern-villa-in-suburb-area-7031594.webp",
+          "alt": "Modern luxury home exterior with sleek architecture and lush greenery. Reference photograph for Sela Residence.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/landscape-with-modern-residential-house-against-cloudy-sky-7031602.webp",
+          "alt": "A contemporary villa surrounded by lush green lawn under a bright blue sky. Reference photograph for Sela Residence.",
+          "width": 1800,
+          "height": 1121,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/four-brown-wooden-chairs-2635038.webp",
+          "alt": "Bright and spacious kitchen interior featuring bar stools and modern design elements. Reference photograph for Sela Residence.",
+          "width": 2400,
+          "height": 1602,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/modern-minimalist-living-room-interior-design-1669799.webp",
+          "alt": "Stylish minimalist living room with modern furniture and warm lighting. Reference photograph for Sela Residence.",
+          "width": 1800,
+          "height": 1202,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/apartment-interior-with-bed-near-windows-with-curtains-6585757.webp",
+          "alt": "A luxurious and modern bedroom featuring minimalist design and elegant decor. Reference photograph for Sela Residence.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/contemporary-restroom-with-marble-walls-and-parquet-floor-6585758.webp",
+          "alt": "Bathroom with marble walls, modern fixtures, and stylish decor. Reference photograph for Sela Residence.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        }
+      ],
+      "context": "Courtyard living",
+      "materials": "Stone & timber",
+      "spatialFocus": "Garden threshold",
+      "initiative": "Self-directed",
+      "format": "Visual study"
+    },
+    {
+      "slug": "nocturne-house",
+      "name": "Nocturne House",
+      "status": "Design study",
+      "concept": "A residential study in shadow, weight, and warm light. Dark timber meets pale mineral surfaces to give each room a distinct depth. Low lighting and layered thresholds suggest an intimate evening atmosphere without closing the house to daylight.",
+      "category": "Modern Residence",
+      "images": [
+        {
+          "src": "/images/photography/modern-minimalist-living-room-interior-design-1669799.webp",
+          "alt": "Stylish minimalist living room with modern furniture and warm lighting. Reference photograph for Nocturne House.",
+          "width": 1800,
+          "height": 1202,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/interior-design-of-a-house-1571460.webp",
+          "alt": "Contemporary living room with neutral tones, a sleek sofa, and elegant wooden staircase. Reference photograph for Nocturne House.",
+          "width": 2400,
+          "height": 1543,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/interior-design-of-home-1643383.webp",
+          "alt": "Modern living room featuring chic furniture, stylish decor, and a minimalist kitchen. Reference photograph for Nocturne House.",
+          "width": 1800,
+          "height": 1185,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/white-wooden-modular-kitchen-1643384.webp",
+          "alt": "Modern kitchen interior with minimalistic design and wooden accents, captured with natural lighting. Reference photograph for Nocturne House.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/green-2-seat-sofa-1918291.webp",
+          "alt": "Contemporary living room with elegant decor and cozy furniture in urban setting. Reference photograph for Nocturne House.",
+          "width": 2400,
+          "height": 1350,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/four-brown-wooden-chairs-2635038.webp",
+          "alt": "Bright and spacious kitchen interior featuring bar stools and modern design elements. Reference photograph for Nocturne House.",
+          "width": 2400,
+          "height": 1602,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/living-room-1080719.webp",
+          "alt": "Bright living room with modern decor, featuring a glass table, plush sofas, and decorative elements in Austin, TX. Reference photograph for Nocturne House.",
+          "width": 1800,
+          "height": 1200,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/armchair-near-table-and-ottoman-2079249.webp",
+          "alt": "Warm and inviting modern living space with natural decor and a cozy atmosphere. Reference photograph for Nocturne House.",
+          "width": 1800,
+          "height": 2700,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/wardrobe-and-bathroom-with-glass-walls-in-modern-bedroom-6585625.webp",
+          "alt": "Discover sleek modern design featuring a bathroom with walk-in shower and closet. Reference photograph for Nocturne House.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/photo-of-bedroom-1454806.webp",
+          "alt": "Stylish and contemporary bedroom featuring a cityscape artwork, colorful pillows, and modern decor. Reference photograph for Nocturne House.",
+          "width": 1800,
+          "height": 1107,
+          "position": "center"
+        }
+      ],
+      "context": "Layered light",
+      "materials": "Dark timber & plaster",
+      "spatialFocus": "Private retreat",
+      "initiative": "Self-directed",
+      "format": "Visual study"
+    },
+    {
+      "slug": "the-avara-villa",
+      "name": "The Avara Villa",
+      "status": "Design study",
+      "concept": "An open-air villa study exploring the space between shelter and landscape. Broad roof planes frame outdoor rooms, while stone floors continue across shaded terraces. A restrained material palette lets water, planting, and changing light set the rhythm.",
+      "category": "Luxury Villa",
+      "images": [
+        {
+          "src": "/images/photography/a-luxury-villa-with-a-swimming-pool-at-dusk-28054849.webp",
+          "alt": "Stone villa with infinity pool offers serene vacation vibes at twilight. Reference photograph for The Avara Villa.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/white-and-brown-concrete-building-near-the-swimming-pool-10647324.webp",
+          "alt": "Explore this luxurious modern villa in Dubai with a stunning swimming pool and palm trees. Reference photograph for The Avara Villa.",
+          "width": 2400,
+          "height": 1600,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/a-large-villa-with-a-swimming-pool-and-terrace-27626186.webp",
+          "alt": "Contemporary villa featuring a spacious infinity pool and breathtaking mountain backdrop. Reference photograph for The Avara Villa.",
+          "width": 1800,
+          "height": 1200,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/a-cozy-cabana-close-to-a-swimming-pool-3209049.webp",
+          "alt": "Tropical outdoor patio featuring a cabana, seating area, and swimming pool, perfect for luxury relaxation. Reference photograph for The Avara Villa.",
+          "width": 1800,
+          "height": 1202,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/brown-wooden-house-infront-of-swimming-pool-under-blue-sky-32870.webp",
+          "alt": "Wooden villa with a large pool and cozy lights, perfect for a luxurious escape. Reference photograph for The Avara Villa.",
+          "width": 1800,
+          "height": 1078,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/bedroom-interior-setup-271624.webp",
+          "alt": "Modern hotel room featuring cozy decor and neutral tones with natural light. Reference photograph for The Avara Villa.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/brown-wooden-sofa-set-with-lighted-table-lamp-189333.webp",
+          "alt": "Living room featuring elegant furniture and warm lighting. Reference photograph for The Avara Villa.",
+          "width": 1800,
+          "height": 1200,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/apartment-interior-with-bed-near-windows-with-curtains-6585757.webp",
+          "alt": "A luxurious and modern bedroom featuring minimalist design and elegant decor. Reference photograph for The Avara Villa.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/photo-of-bedroom-1454806.webp",
+          "alt": "Stylish and contemporary bedroom featuring a cityscape artwork, colorful pillows, and modern decor. Reference photograph for The Avara Villa.",
+          "width": 1800,
+          "height": 1107,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/contemporary-restroom-with-marble-walls-and-parquet-floor-6585758.webp",
+          "alt": "Bathroom with marble walls, modern fixtures, and stylish decor. Reference photograph for The Avara Villa.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        }
+      ],
+      "context": "Tropical living",
+      "materials": "Stone & natural fibres",
+      "spatialFocus": "Open-air rooms",
+      "initiative": "Self-directed",
+      "format": "Visual study"
+    },
+    {
+      "slug": "forme-workspace",
+      "name": "Forme Workspace",
+      "status": "Design study",
+      "concept": "A workplace interior study organised around a shared table rather than enclosed offices. Timber surfaces and clear circulation establish a calm setting for focused work and conversation. Layered lighting distinguishes gathering spaces from quieter edges.",
+      "category": "Commercial Interior",
+      "images": [
+        {
+          "src": "/images/photography/modern-restaurant-interior-with-wooden-ceiling-design-31071253.webp",
+          "alt": "Timber surfaces and shared interior space, a material reference for Forme Workspace.",
+          "width": 1800,
+          "height": 2700,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/modern-restaurant-interior-with-wooden-ceiling-design-30479386.webp",
+          "alt": "Restaurant interior featuring wooden ceiling and red leather seating. Reference photograph for Forme Workspace.",
+          "width": 1800,
+          "height": 2400,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/wooden-table-and-chairs-at-a-dining-area-13869876.webp",
+          "alt": "Warm and inviting dining area featuring a wooden ceiling, elegant chandelier, and modern furniture. Reference photograph for Forme Workspace.",
+          "width": 1800,
+          "height": 1200,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/plants-and-lamp-near-table-in-restaurant-18177440.webp",
+          "alt": "Cozy restaurant interior featuring plants and modern lighting creating a warm ambiance. Reference photograph for Forme Workspace.",
+          "width": 1800,
+          "height": 2700,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/bar-interior-and-window-4784165.webp",
+          "alt": "Warm, inviting restaurant interior with rustic charm and wine bottles on display. Reference photograph for Forme Workspace.",
+          "width": 1800,
+          "height": 2709,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/interior-of-restaurant-14590691.webp",
+          "alt": "Warm and inviting restaurant interior with wooden decor and ambient lighting. Reference photograph for Forme Workspace.",
+          "width": 1800,
+          "height": 1200,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/table-and-elegant-chairs-inside-a-restaurant-10633476.webp",
+          "alt": "Restaurant interior view with chandelier and elegant decor through window. Reference photograph for Forme Workspace.",
+          "width": 1800,
+          "height": 2700,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/view-of-a-restaurant-interior-12638919.webp",
+          "alt": "Chic restaurant setting with modern decor, chairs, and a beautifully set table ready for dining. Reference photograph for Forme Workspace.",
+          "width": 1800,
+          "height": 2700,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/clear-drinking-glasses-on-brown-wooden-table-9685244.webp",
+          "alt": "Warm and inviting restaurant interior with wooden tables and elegant glassware, perfect for dining. Reference photograph for Forme Workspace.",
+          "width": 1800,
+          "height": 2700,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/empty-seats-on-a-cafe-12640476.webp",
+          "alt": "Inviting cafe scene with wooden tables, chairs, and wall-mounted potted plants. Reference photograph for Forme Workspace.",
+          "width": 1800,
+          "height": 2700,
+          "position": "center"
+        }
+      ],
+      "context": "Shared workspace",
+      "materials": "Timber & metal",
+      "spatialFocus": "Common table",
+      "initiative": "Self-directed",
+      "format": "Visual study"
+    },
+    {
+      "slug": "terra-courtyard",
+      "name": "Terra Courtyard",
+      "status": "Design study",
+      "concept": "An inward-looking residence study with a planted courtyard at its centre. Earth-toned surfaces and framed garden views bring a sense of ground into the rooms. Circulation follows the courtyard edge, allowing the landscape to connect otherwise separate spaces.",
+      "category": "Contemporary Residence",
+      "images": [
+        {
+          "src": "/images/photography/courtyard-of-modern-residential-house-in-summer-7031600.webp",
+          "alt": "Contemporary villa with large green lawn and clear blue sky. Reference photograph for Terra Courtyard.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/exterior-of-fenced-modern-villa-in-suburb-area-7031594.webp",
+          "alt": "Modern luxury home exterior with sleek architecture and lush greenery. Reference photograph for Terra Courtyard.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/contemporary-villa-against-cloudy-blue-sky-7031595.webp",
+          "alt": "Contemporary house with wood and stone facade set against a vibrant blue sky. Reference photograph for Terra Courtyard.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/landscape-with-modern-residential-house-against-cloudy-sky-7031602.webp",
+          "alt": "A contemporary villa surrounded by lush green lawn under a bright blue sky. Reference photograph for Terra Courtyard.",
+          "width": 1800,
+          "height": 1121,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/stylish-modern-villa-17174766.webp",
+          "alt": "Modern villa with wooden accents and lush greenery in urban setting. Reference photograph for Terra Courtyard.",
+          "width": 1800,
+          "height": 2700,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/interior-design-of-a-house-1571460.webp",
+          "alt": "Contemporary living room with neutral tones, a sleek sofa, and elegant wooden staircase. Reference photograph for Terra Courtyard.",
+          "width": 2400,
+          "height": 1543,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/four-brown-wooden-chairs-2635038.webp",
+          "alt": "Bright and spacious kitchen interior featuring bar stools and modern design elements. Reference photograph for Terra Courtyard.",
+          "width": 2400,
+          "height": 1602,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/modern-minimalist-living-room-interior-design-1669799.webp",
+          "alt": "Stylish minimalist living room with modern furniture and warm lighting. Reference photograph for Terra Courtyard.",
+          "width": 1800,
+          "height": 1202,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/apartment-interior-with-bed-near-windows-with-curtains-6585757.webp",
+          "alt": "A luxurious and modern bedroom featuring minimalist design and elegant decor. Reference photograph for Terra Courtyard.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/living-room-1080719.webp",
+          "alt": "Bright living room with modern decor, featuring a glass table, plush sofas, and decorative elements in Austin, TX. Reference photograph for Terra Courtyard.",
+          "width": 1800,
+          "height": 1200,
+          "position": "center"
+        }
+      ],
+      "context": "Garden rooms",
+      "materials": "Earth tones & concrete",
+      "spatialFocus": "Courtyard edge",
+      "initiative": "Self-directed",
+      "format": "Visual study"
+    },
+    {
+      "slug": "maison-kova",
+      "name": "Maison Kova",
+      "status": "Design study",
+      "concept": "An interior study centred on the meeting of timber, stone, and soft textiles. Built-in elements keep the rooms legible, while freestanding pieces introduce a less formal rhythm. Material changes mark transitions without breaking the continuity of the plan.",
+      "category": "Interior Design",
+      "images": [
+        {
+          "src": "/images/photography/interior-design-of-a-house-1571460.webp",
+          "alt": "Contemporary living room with neutral tones, a sleek sofa, and elegant wooden staircase. Reference photograph for Maison Kova.",
+          "width": 2400,
+          "height": 1543,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/modern-minimalist-living-room-interior-design-1669799.webp",
+          "alt": "Stylish minimalist living room with modern furniture and warm lighting. Reference photograph for Maison Kova.",
+          "width": 1800,
+          "height": 1202,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/interior-design-of-home-1643383.webp",
+          "alt": "Modern living room featuring chic furniture, stylish decor, and a minimalist kitchen. Reference photograph for Maison Kova.",
+          "width": 1800,
+          "height": 1185,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/white-wooden-modular-kitchen-1643384.webp",
+          "alt": "Modern kitchen interior with minimalistic design and wooden accents, captured with natural lighting. Reference photograph for Maison Kova.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/green-2-seat-sofa-1918291.webp",
+          "alt": "Contemporary living room with elegant decor and cozy furniture in urban setting. Reference photograph for Maison Kova.",
+          "width": 2400,
+          "height": 1350,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/four-brown-wooden-chairs-2635038.webp",
+          "alt": "Bright and spacious kitchen interior featuring bar stools and modern design elements. Reference photograph for Maison Kova.",
+          "width": 2400,
+          "height": 1602,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/wardrobe-and-bathroom-with-glass-walls-in-modern-bedroom-6585625.webp",
+          "alt": "Discover sleek modern design featuring a bathroom with walk-in shower and closet. Reference photograph for Maison Kova.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/photo-of-bedroom-1454806.webp",
+          "alt": "Stylish and contemporary bedroom featuring a cityscape artwork, colorful pillows, and modern decor. Reference photograph for Maison Kova.",
+          "width": 1800,
+          "height": 1107,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/apartment-interior-with-bed-near-windows-with-curtains-6585757.webp",
+          "alt": "A luxurious and modern bedroom featuring minimalist design and elegant decor. Reference photograph for Maison Kova.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/contemporary-restroom-with-marble-walls-and-parquet-floor-6585758.webp",
+          "alt": "Bathroom with marble walls, modern fixtures, and stylish decor. Reference photograph for Maison Kova.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        }
+      ],
+      "context": "Material contrasts",
+      "materials": "Timber & textiles",
+      "spatialFocus": "Continuous interiors",
+      "initiative": "Self-directed",
+      "format": "Visual study"
+    },
+    {
+      "slug": "the-luma-house",
+      "name": "The Luma House",
+      "status": "Design study",
+      "concept": "A home study considering daylight as the organising material. Pale finishes and generous openings carry light towards the centre of the plan. Sheltered edges offer places to read and pause, balancing open communal rooms with more private retreats.",
+      "category": "Residential Architecture",
+      "images": [
+        {
+          "src": "/images/photography/living-room-1080719.webp",
+          "alt": "Bright living room with modern decor, featuring a glass table, plush sofas, and decorative elements in Austin, TX. Reference photograph for The Luma House.",
+          "width": 1800,
+          "height": 1200,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/interior-design-of-home-1643383.webp",
+          "alt": "Modern living room featuring chic furniture, stylish decor, and a minimalist kitchen. Reference photograph for The Luma House.",
+          "width": 1800,
+          "height": 1185,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/green-2-seat-sofa-1918291.webp",
+          "alt": "Contemporary living room with elegant decor and cozy furniture in urban setting. Reference photograph for The Luma House.",
+          "width": 2400,
+          "height": 1350,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/gray-fabric-sofa-placed-indoor-1571468.webp",
+          "alt": "Sleek and stylish living room with modern furniture and minimalist decor in a contemporary apartment. Reference photograph for The Luma House.",
+          "width": 1800,
+          "height": 1202,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/bedroom-interior-setup-271624.webp",
+          "alt": "Modern hotel room featuring cozy decor and neutral tones with natural light. Reference photograph for The Luma House.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/four-brown-wooden-chairs-2635038.webp",
+          "alt": "Bright and spacious kitchen interior featuring bar stools and modern design elements. Reference photograph for The Luma House.",
+          "width": 2400,
+          "height": 1602,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/armchair-near-table-and-ottoman-2079249.webp",
+          "alt": "Warm and inviting modern living space with natural decor and a cozy atmosphere. Reference photograph for The Luma House.",
+          "width": 1800,
+          "height": 2700,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/photo-of-bedroom-1454806.webp",
+          "alt": "Stylish and contemporary bedroom featuring a cityscape artwork, colorful pillows, and modern decor. Reference photograph for The Luma House.",
+          "width": 1800,
+          "height": 1107,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/modern-minimalist-living-room-interior-design-1669799.webp",
+          "alt": "Stylish minimalist living room with modern furniture and warm lighting. Reference photograph for The Luma House.",
+          "width": 1800,
+          "height": 1202,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/kitchen-and-dining-area-1080721.webp",
+          "alt": "Modern kitchen with white cabinets and island in natural light. Reference photograph for The Luma House.",
+          "width": 1800,
+          "height": 1200,
+          "position": "center"
+        }
+      ],
+      "context": "Daylight study",
+      "materials": "Pale plaster & glass",
+      "spatialFocus": "Sheltered openings",
+      "initiative": "Self-directed",
+      "format": "Visual study"
+    },
+    {
+      "slug": "atelier-sora",
+      "name": "Atelier Sora",
+      "status": "Design study",
+      "concept": "A creative studio study built around making, meeting, and exchanging ideas. A generous work surface anchors the interior, with open storage and flexible seating around it. Warm natural materials bring a domestic ease to a purposeful working environment.",
+      "category": "Creative Workspace",
+      "images": [
+        {
+          "src": "/images/photography/interior-design-of-a-house-1571460.webp",
+          "alt": "Timber surfaces and shared interior space, a material reference for Atelier Sora.",
+          "width": 2400,
+          "height": 1543,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/four-brown-wooden-chairs-2635038.webp",
+          "alt": "Bright and spacious kitchen interior featuring bar stools and modern design elements. Reference photograph for Atelier Sora.",
+          "width": 2400,
+          "height": 1602,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/white-wooden-modular-kitchen-1643384.webp",
+          "alt": "Modern kitchen interior with minimalistic design and wooden accents, captured with natural lighting. Reference photograph for Atelier Sora.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/photograph-of-a-kitchen-13722891.webp",
+          "alt": "A sleek and modern kitchen design featuring dark cabinetry and ambient lighting. Reference photograph for Atelier Sora.",
+          "width": 1800,
+          "height": 2250,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/kitchen-and-dining-area-1080721.webp",
+          "alt": "Modern kitchen with white cabinets and island in natural light. Reference photograph for Atelier Sora.",
+          "width": 1800,
+          "height": 1200,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/white-wooden-cupboards-2724749.webp",
+          "alt": "And elegant kitchen featuring white cabinetry, island, and stainless steel appliances. Reference photograph for Atelier Sora.",
+          "width": 1800,
+          "height": 1200,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/black-kettle-beside-condiment-shakers-and-green-fruits-and-plants-on-t-1080696.webp",
+          "alt": "Sunlit dining room with contemporary decor and a rustic brick wall, featuring stylish lighting and a wooden table. Reference photograph for Atelier Sora.",
+          "width": 1800,
+          "height": 2700,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/kitchen-room-with-white-wall-5824883.webp",
+          "alt": "Contemporary kitchen interior featuring stainless steel appliances and hanging plants. Reference photograph for Atelier Sora.",
+          "width": 1800,
+          "height": 1200,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/apartment-interior-with-bed-near-windows-with-curtains-6585757.webp",
+          "alt": "A luxurious and modern bedroom featuring minimalist design and elegant decor. Reference photograph for Atelier Sora.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/contemporary-restroom-with-marble-walls-and-parquet-floor-6585758.webp",
+          "alt": "Bathroom with marble walls, modern fixtures, and stylish decor. Reference photograph for Atelier Sora.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        }
+      ],
+      "context": "Creative studio",
+      "materials": "Timber & open shelving",
+      "spatialFocus": "Flexible workspace",
+      "initiative": "Self-directed",
+      "format": "Visual study"
+    },
+    {
+      "slug": "pavilion-nusa",
+      "name": "Pavilion Nusa",
+      "status": "Design study",
+      "concept": "A pavilion study exploring a light structure over a grounded, open living platform. The roof provides a clear architectural outline while the edges remain permeable. Seating, shade, and filtered views suggest a gathering place shaped by its relationship to the landscape.",
+      "category": "Architectural Concept",
+      "images": [
+        {
+          "src": "/images/photography/sofa-chairs-in-living-room-1648776.webp",
+          "alt": "Modern living room with chandelier, sofa, armchairs, and stylish decor. Reference photograph for Pavilion Nusa.",
+          "width": 2400,
+          "height": 1611,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/brown-wooden-house-infront-of-swimming-pool-under-blue-sky-32870.webp",
+          "alt": "Wooden villa with a large pool and cozy lights, perfect for a luxurious escape. Reference photograph for Pavilion Nusa.",
+          "width": 1800,
+          "height": 1078,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/a-cozy-cabana-close-to-a-swimming-pool-3209049.webp",
+          "alt": "Tropical outdoor patio featuring a cabana, seating area, and swimming pool, perfect for luxury relaxation. Reference photograph for Pavilion Nusa.",
+          "width": 1800,
+          "height": 1202,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/a-luxury-villa-with-a-swimming-pool-at-dusk-28054849.webp",
+          "alt": "Stone villa with infinity pool offers serene vacation vibes at twilight. Reference photograph for Pavilion Nusa.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/bedroom-interior-setup-271624.webp",
+          "alt": "Modern hotel room featuring cozy decor and neutral tones with natural light. Reference photograph for Pavilion Nusa.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/brown-wooden-sofa-set-with-lighted-table-lamp-189333.webp",
+          "alt": "Living room featuring elegant furniture and warm lighting. Reference photograph for Pavilion Nusa.",
+          "width": 1800,
+          "height": 1200,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/modern-restaurant-interior-with-wooden-ceiling-design-31071253.webp",
+          "alt": "Restaurant interior featuring wooden decor and ambient lighting. Reference photograph for Pavilion Nusa.",
+          "width": 1800,
+          "height": 2700,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/modern-restaurant-interior-with-wooden-ceiling-design-30479386.webp",
+          "alt": "Restaurant interior featuring wooden ceiling and red leather seating. Reference photograph for Pavilion Nusa.",
+          "width": 1800,
+          "height": 2400,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/photo-of-bedroom-1454806.webp",
+          "alt": "Stylish and contemporary bedroom featuring a cityscape artwork, colorful pillows, and modern decor. Reference photograph for Pavilion Nusa.",
+          "width": 1800,
+          "height": 1107,
+          "position": "center"
+        },
+        {
+          "src": "/images/photography/apartment-interior-with-bed-near-windows-with-curtains-6585757.webp",
+          "alt": "A luxurious and modern bedroom featuring minimalist design and elegant decor. Reference photograph for Pavilion Nusa.",
+          "width": 1800,
+          "height": 1201,
+          "position": "center"
+        }
+      ],
+      "context": "Landscape study",
+      "materials": "Timber & mineral floors",
+      "spatialFocus": "Open gathering space",
+      "initiative": "Self-directed",
+      "format": "Visual study"
+    }
+  ],
+  "hero": [
+    {
+      "src": "/images/photography/white-and-brown-concrete-building-near-the-swimming-pool-10647324.webp",
+      "alt": "Explore this luxurious modern villa in Dubai with a stunning swimming pool and palm trees.",
+      "width": 2400,
+      "height": 1600,
+      "position": "center"
+    },
+    {
+      "src": "/images/photography/interior-design-of-a-house-1571460.webp",
+      "alt": "Contemporary living room with neutral tones, a sleek sofa, and elegant wooden staircase.",
+      "width": 2400,
+      "height": 1543,
+      "position": "center"
+    },
+    {
+      "src": "/images/photography/green-2-seat-sofa-1918291.webp",
+      "alt": "Contemporary living room with elegant decor and cozy furniture in urban setting.",
+      "width": 2400,
+      "height": 1350,
+      "position": "center"
+    },
+    {
+      "src": "/images/photography/four-brown-wooden-chairs-2635038.webp",
+      "alt": "Bright and spacious kitchen interior featuring bar stools and modern design elements.",
+      "width": 2400,
+      "height": 1602,
+      "position": "center"
+    },
+    {
+      "src": "/images/photography/sofa-chairs-in-living-room-1648776.webp",
+      "alt": "Luxurious modern living room with chandelier, sofa, armchairs, and stylish decor.",
+      "width": 2400,
+      "height": 1611,
+      "position": "center"
+    }
+  ],
+  "services": [
+    {
+      "title": "Architectural Design",
+      "description": "Considered buildings, interiors, and a sense of place",
+      "icon": "/images/services/vantra-architecture.svg"
+    },
+    {
+      "title": "Construction & Development",
+      "description": "Coordinated delivery, technical care, and site oversight",
+      "icon": "/images/services/vantra-construction.svg"
+    },
+    {
+      "title": "Interior & Furniture",
+      "description": "Materials, bespoke joinery, and furnishings",
+      "icon": "/images/services/vantra-interior.svg"
+    },
+    {
+      "title": "Spatial Planning",
+      "description": "Spaces for living, working, and gathering",
+      "icon": "/images/services/vantra-planning.svg"
+    }
+  ],
+  "process": [
+    {
+      "title": "Discovery",
+      "description": "We begin by listening: how a space will be used, what matters to its occupants, and what the setting offers. These conversations establish priorities and a practical brief before drawing begins."
+    },
+    {
+      "title": "Concept Development",
+      "description": "Sketches and spatial studies test the brief against light, proportion, and movement. We compare a few clear directions, developing the idea that gives the project its strongest sense of purpose."
+    },
+    {
+      "title": "Design Refinement",
+      "description": "The chosen direction becomes an arrangement of rooms, openings, and structure. We review scale and circulation together, making each decision serve daily use and the larger composition."
+    },
+    {
+      "title": "Material Selection",
+      "description": "Samples bring colour, texture, and performance into the discussion. We weigh maintenance, sourcing, and the way surfaces age, selecting a restrained palette that supports the character of the space."
+    },
+    {
+      "title": "Spatial Detailing",
+      "description": "Joinery, lighting, furniture, and transitions are developed as parts of one interior. Careful junctions and considered dimensions bring clarity to the spaces people encounter at close range."
+    },
+    {
+      "title": "Project Realization",
+      "description": "Drawings and specifications communicate the design for delivery. Through coordination and review, the focus remains on resolving practical questions without losing the intent established at the start."
+    }
+  ],
+  "about": [
+    "About VANTRA STUDIO",
+    "VANTRA STUDIO is a contemporary design practice creating architecture and interiors with clarity, character, and lasting relevance.",
+    "Our approach brings together thoughtful planning, material exploration, and close attention to the relationship between people and their surroundings. We believe meaningful spaces are shaped not only by how they look, but by how they are experienced. Each decision starts with how a space is used."
+  ],
+  "team": [
+    {
+      "name": "Adrian Wiratama",
+      "role": "Design Director & Co-Founder",
+      "image": "/images/photography/interior-design-of-a-house-1571460.webp",
+      "alt": "A quiet interior with timber detailing; editorial studio imagery, not a portrait.",
+      "description": "Adrian leads the studio's architectural direction, bringing a considered approach to form, material, and spatial experience."
+    },
+    {
+      "name": "Nadia Prameswari",
+      "role": "Creative Director & Co-Founder",
+      "image": "/images/photography/modern-minimalist-living-room-interior-design-1669799.webp",
+      "alt": "A naturally lit interior with a restrained material palette; editorial studio imagery, not a portrait.",
+      "description": "Nadia guides the studio's creative vision, focusing on meaningful interiors, thoughtful details, and contemporary design expression."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "touch opens fullscreen menu",
+    "passed": true
+  },
+  {
+    "name": "touch closes menu",
+    "passed": true
+  },
+  {
+    "name": "touch swipe advances gallery",
+    "passed": true
+  }
+]

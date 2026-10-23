@@ -1,0 +1,38 @@
+[
+  {
+    "selector": ".services-section .eyebrow",
+    "ratio": 9.078329008996242
+  },
+  {
+    "selector": ".services-grid p",
+    "ratio": 9.078329008996242
+  },
+  {
+    "selector": ".process-grid p",
+    "ratio": 9.518270415224858
+  },
+  {
+    "selector": ".contact-description",
+    "ratio": 9.078329008996242
+  },
+  {
+    "selector": ".floating-field span",
+    "ratio": 9.078329008996242
+  },
+  {
+    "selector": ".form-actions > p",
+    "ratio": 9.078329008996242
+  },
+  {
+    "selector": ".about-paragraphs",
+    "ratio": 9.518270415224858
+  },
+  {
+    "selector": ".footer-information address",
+    "ratio": 9.518270415224858
+  },
+  {
+    "selector": ".footer-copyright",
+    "ratio": 5.082018071470556
+  }
+]

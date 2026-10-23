@@ -1,0 +1,68 @@
+{
+  "services": [
+    {
+      "title": "Architecture & Design",
+      "description": "Architecture, Interior Design, Landscape & Urban Design",
+      "icon": "https://arctex.id/_astro/architecture-design.FGGZbbCQ.png"
+    },
+    {
+      "title": "General Contractor",
+      "description": "Construction, Project Management & Site Supervision",
+      "icon": "https://arctex.id/_astro/general-contractor.e162WGvG.png"
+    },
+    {
+      "title": "Furniture & Furnishing",
+      "description": "Custom Furniture, Built-in & Complete Furnishing",
+      "icon": "https://arctex.id/_astro/furniture-furnishing.DIPDA2d2.png"
+    },
+    {
+      "title": "Real Estate",
+      "description": "Property Sales, Leasing & Investment Solutions",
+      "icon": "https://arctex.id/_astro/real-estate.SkluzE9X.png"
+    }
+  ],
+  "process": [
+    {
+      "title": "Design",
+      "description": "Each project begins with early ideas explored through sketches, models, drawings, digital tools, and 3D studies, then refined with the client into a clear and considered architectural direction."
+    },
+    {
+      "title": "Coordination",
+      "description": "We coordinate with authorities and specialist consultants on structural, mechanical, project cost, and regulatory matters, resolving needs while preserving the clarity and quality of the design."
+    },
+    {
+      "title": "Detail",
+      "description": "We refine the design through careful study of form, material, proportion, performance, and construction, ensuring each decision supports overall function, coherence, and long-term durability."
+    },
+    {
+      "title": "Selection",
+      "description": "We review quotations, assess contractor capabilities, and compare cost, craftsmanship, and technical understanding to recommend the builder best suited to carry the project through construction."
+    },
+    {
+      "title": "Interior",
+      "description": "We develop interiors as part of the architecture, carefully considering materials, furniture, lighting, texture, and proportion to create spaces that feel cohesive, calm, balanced, and enduring."
+    },
+    {
+      "title": "Construction",
+      "description": "We stay involved throughout construction, coordinating consultants and contractors, reviewing site progress, resolving details, and protecting the original design intent through final handover."
+    }
+  ],
+  "about": [
+    "About Arctex Indonesia",
+    "ARCTEX INDONESIA is a studio based in Jakarta & Bandung, specializing in architecture, design, and construction.",
+    "Our work across planning, interior design, construction, and project delivery is grounded in how people use and experience spaces, and how those spaces are built to last. Working closely with clients, consultants, and craftsmen, we consider each project from the way it is designed to the way it is built and experienced.",
+    "Creative Director & Principal",
+    "Managing Director & Principal"
+  ],
+  "team": [
+    {
+      "role": "Creative Director & Principal",
+      "image": "https://arctex.id/_astro/hans-dian-sintong.DgHEzTRF.png"
+    },
+    {
+      "role": "Managing Director & Principal",
+      "image": "https://arctex.id/_astro/munawar-zikri-azhari.T311J9R3.png"
+    }
+  ],
+  "profile": "https://drive.google.com/file/d/1Q1m8mn6RNaHwF0Se1DEZR7-UahhAAL24/view?usp=sharing"
+}

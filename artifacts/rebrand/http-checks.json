@@ -1,0 +1,186 @@
+[
+  {
+    "route": "/",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/works",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/works/sela-residence",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/works/nocturne-house",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/works/the-avara-villa",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/works/forme-workspace",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/works/terra-courtyard",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/works/maison-kova",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/works/the-luma-house",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/works/atelier-sora",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/works/pavilion-nusa",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/works/rumah-teduh",
+    "status": 308,
+    "destination": "/works/sela-residence",
+    "passed": true
+  },
+  {
+    "route": "/works/kayu-loft",
+    "status": 308,
+    "destination": "/works/nocturne-house",
+    "passed": true
+  },
+  {
+    "route": "/works/villa-saka",
+    "status": 308,
+    "destination": "/works/the-avara-villa",
+    "passed": true
+  },
+  {
+    "route": "/works/atrium-niaga",
+    "status": 308,
+    "destination": "/works/forme-workspace",
+    "passed": true
+  },
+  {
+    "route": "/works/selasar-ampat",
+    "status": 308,
+    "destination": "/works/terra-courtyard",
+    "passed": true
+  },
+  {
+    "route": "/works/tangga-bening",
+    "status": 308,
+    "destination": "/works/maison-kova",
+    "passed": true
+  },
+  {
+    "route": "/works/ruang-cahaya",
+    "status": 308,
+    "destination": "/works/the-luma-house",
+    "passed": true
+  },
+  {
+    "route": "/works/dapur-terbuka",
+    "status": 308,
+    "destination": "/works/atelier-sora",
+    "passed": true
+  },
+  {
+    "route": "/works/balai-senja",
+    "status": 308,
+    "destination": "/works/pavilion-nusa",
+    "passed": true
+  },
+  {
+    "route": "/branding/vantra-logo.svg",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/branding/vantra-logo-dark.svg",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/branding/vantra-monogram.svg",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/branding/favicon.svg",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/branding/social-preview.png",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/branding/apple-touch-icon.png",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/images/services/vantra-architecture.svg",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/images/services/vantra-construction.svg",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/images/services/vantra-interior.svg",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/images/services/vantra-planning.svg",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/works/not-a-project",
+    "status": 404,
+    "passed": true
+  },
+  {
+    "route": "/images/brand/wordmark.png",
+    "status": 404,
+    "passed": true
+  },
+  {
+    "route": "/images/brand/symbol.png",
+    "status": 404,
+    "passed": true
+  },
+  {
+    "route": "/images/team/hans-dian-sintong.png",
+    "status": 404,
+    "passed": true
+  },
+  {
+    "route": "/images/team/munawar-zikri-azhari.png",
+    "status": 404,
+    "passed": true
+  }
+]

@@ -1,0 +1,452 @@
+[
+  {
+    "width": 1440,
+    "route": "/",
+    "sections": [
+      {
+        "index": 0,
+        "heightDelta": 0,
+        "widthDelta": 0.0,
+        "yDelta": 0
+      },
+      {
+        "index": 1,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0
+      },
+      {
+        "index": 2,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      },
+      {
+        "index": 3,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      },
+      {
+        "index": 4,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      },
+      {
+        "index": 5,
+        "heightDelta": 0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      }
+    ],
+    "footerHeightDelta": 0.0,
+    "totalHeightDelta": 0
+  },
+  {
+    "width": 1440,
+    "route": "/works",
+    "sections": [
+      {
+        "index": 0,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0
+      },
+      {
+        "index": 1,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      }
+    ],
+    "footerHeightDelta": 0.0,
+    "totalHeightDelta": 0
+  },
+  {
+    "width": 1440,
+    "route": "/works/sela-residence",
+    "sections": [
+      {
+        "index": 0,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0
+      },
+      {
+        "index": 1,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      },
+      {
+        "index": 2,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      }
+    ],
+    "footerHeightDelta": 0.0,
+    "totalHeightDelta": 0
+  },
+  {
+    "width": 1920,
+    "route": "/",
+    "sections": [
+      {
+        "index": 0,
+        "heightDelta": 0,
+        "widthDelta": 0.0,
+        "yDelta": 0
+      },
+      {
+        "index": 1,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0
+      },
+      {
+        "index": 2,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      },
+      {
+        "index": 3,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      },
+      {
+        "index": 4,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      },
+      {
+        "index": 5,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      }
+    ],
+    "footerHeightDelta": 0.0,
+    "totalHeightDelta": 0
+  },
+  {
+    "width": 1920,
+    "route": "/works",
+    "sections": [
+      {
+        "index": 0,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0
+      },
+      {
+        "index": 1,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      }
+    ],
+    "footerHeightDelta": 0.0,
+    "totalHeightDelta": 0
+  },
+  {
+    "width": 1920,
+    "route": "/works/sela-residence",
+    "sections": [
+      {
+        "index": 0,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0
+      },
+      {
+        "index": 1,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      },
+      {
+        "index": 2,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      }
+    ],
+    "footerHeightDelta": 0.0,
+    "totalHeightDelta": 0
+  },
+  {
+    "width": 768,
+    "route": "/",
+    "sections": [
+      {
+        "index": 0,
+        "heightDelta": 0,
+        "widthDelta": 0.0,
+        "yDelta": 0
+      },
+      {
+        "index": 1,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0
+      },
+      {
+        "index": 2,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      },
+      {
+        "index": 3,
+        "heightDelta": 0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      },
+      {
+        "index": 4,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      },
+      {
+        "index": 5,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      }
+    ],
+    "footerHeightDelta": 0.0,
+    "totalHeightDelta": 0
+  },
+  {
+    "width": 768,
+    "route": "/works",
+    "sections": [
+      {
+        "index": 0,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0
+      },
+      {
+        "index": 1,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      }
+    ],
+    "footerHeightDelta": 0.0,
+    "totalHeightDelta": 0
+  },
+  {
+    "width": 768,
+    "route": "/works/sela-residence",
+    "sections": [
+      {
+        "index": 0,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0
+      },
+      {
+        "index": 1,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      },
+      {
+        "index": 2,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      }
+    ],
+    "footerHeightDelta": 0.0,
+    "totalHeightDelta": 0
+  },
+  {
+    "width": 390,
+    "route": "/",
+    "sections": [
+      {
+        "index": 0,
+        "heightDelta": 0,
+        "widthDelta": 0.0,
+        "yDelta": 0
+      },
+      {
+        "index": 1,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0
+      },
+      {
+        "index": 2,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      },
+      {
+        "index": 3,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      },
+      {
+        "index": 4,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      },
+      {
+        "index": 5,
+        "heightDelta": 0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      }
+    ],
+    "footerHeightDelta": 0.0,
+    "totalHeightDelta": 0
+  },
+  {
+    "width": 390,
+    "route": "/works",
+    "sections": [
+      {
+        "index": 0,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0
+      },
+      {
+        "index": 1,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      }
+    ],
+    "footerHeightDelta": 0.0,
+    "totalHeightDelta": 0
+  },
+  {
+    "width": 390,
+    "route": "/works/sela-residence",
+    "sections": [
+      {
+        "index": 0,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0
+      },
+      {
+        "index": 1,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      },
+      {
+        "index": 2,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      }
+    ],
+    "footerHeightDelta": 0.0,
+    "totalHeightDelta": 0
+  },
+  {
+    "width": 375,
+    "route": "/",
+    "sections": [
+      {
+        "index": 0,
+        "heightDelta": 0,
+        "widthDelta": 0.0,
+        "yDelta": 0
+      },
+      {
+        "index": 1,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0
+      },
+      {
+        "index": 2,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      },
+      {
+        "index": 3,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      },
+      {
+        "index": 4,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      },
+      {
+        "index": 5,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      }
+    ],
+    "footerHeightDelta": 0.0,
+    "totalHeightDelta": 0
+  },
+  {
+    "width": 375,
+    "route": "/works",
+    "sections": [
+      {
+        "index": 0,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0
+      },
+      {
+        "index": 1,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      }
+    ],
+    "footerHeightDelta": 0.0,
+    "totalHeightDelta": 0
+  },
+  {
+    "width": 375,
+    "route": "/works/sela-residence",
+    "sections": [
+      {
+        "index": 0,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0
+      },
+      {
+        "index": 1,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      },
+      {
+        "index": 2,
+        "heightDelta": 0.0,
+        "widthDelta": 0.0,
+        "yDelta": 0.0
+      }
+    ],
+    "footerHeightDelta": 0.0,
+    "totalHeightDelta": 0
+  }
+]

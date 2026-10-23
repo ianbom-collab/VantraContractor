@@ -1,0 +1,50 @@
+[
+  {
+    "route": "/",
+    "status": 200
+  },
+  {
+    "route": "/works",
+    "status": 200
+  },
+  {
+    "route": "/works/rumah-teduh",
+    "status": 200
+  },
+  {
+    "route": "/works/kayu-loft",
+    "status": 200
+  },
+  {
+    "route": "/works/villa-saka",
+    "status": 200
+  },
+  {
+    "route": "/works/atrium-niaga",
+    "status": 200
+  },
+  {
+    "route": "/works/selasar-ampat",
+    "status": 200
+  },
+  {
+    "route": "/works/tangga-bening",
+    "status": 200
+  },
+  {
+    "route": "/works/ruang-cahaya",
+    "status": 200
+  },
+  {
+    "route": "/works/dapur-terbuka",
+    "status": 200
+  },
+  {
+    "route": "/works/balai-senja",
+    "status": 200
+  },
+  {
+    "route": "/works/does-not-exist",
+    "status": 404
+  }
+]
